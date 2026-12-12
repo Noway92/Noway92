@@ -5,7 +5,7 @@ If you’re looking to collaborate or just want to chat, feel free to send me a 
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/no%C3%A9-le-yhuelic/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:noe.le_yhuelic@edu.devinci.fr) [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?logo=safari&logoColor=white)](https://noe.leyhuelic.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/no%C3%A9-le-yhuelic/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:noe.leyhuelic@outlook.fr) [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?logo=safari&logoColor=white)](https://noe.leyhuelic.fr)
 
 # 💻 Tech Stack:
 
