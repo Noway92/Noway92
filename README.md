@@ -1,7 +1,7 @@
 # 💫 About Me:
-I am currently a student at ESILV, a French engineering school, specializing in Data and Artificial Intelligence.<br>
-I am seeking a motivated company needing a passionate AI/Data & Full-Stack developer .<br>
-If you’re looking for someone to collaborate with or just want to chat, feel free to send me a message.
+I am currently an AI Engineer at Capgemini, with a background in Data and Artificial Intelligence from ESILV.<br>
+Passionate about AI, Data, and Full-Stack development, I love building impactful and innovative solutions.<br>
+If you’re looking to collaborate or just want to chat, feel free to send me a message.
 
 
 ## 🌐 Socials:
